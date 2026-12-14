@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A0B0E"/>
+      <stop offset="55%" stop-color="#0D1920"/>
+      <stop offset="100%" stop-color="#0A0B0E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#3CB9DA" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#003642" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0A0B0E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3CB9DA" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#3CB9DA" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0A0B0E" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A262E"/>
+      <stop offset="100%" stop-color="#0A0B0E"/>
+    </linearGradient>
+    <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131920"/>
+      <stop offset="100%" stop-color="#0A0B0E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <!-- Distant mountain ridge -->
+  <path d="M0,620 L140,490 L290,545 L460,410 L640,515 L810,360 L990,485 L1180,395 L1360,510 L1500,440 L1600,500 L1600,900 L0,900 Z" fill="url(#m1)" opacity="0.85"/>
+  <!-- Mid ridge with faint cyan rim -->
+  <path d="M0,690 L190,560 L360,625 L540,510 L720,615 L910,495 L1120,605 L1320,520 L1490,610 L1600,565 L1600,900 L0,900 Z" fill="url(#m2)"/>
+  <path d="M0,690 L190,560 L360,625 L540,510 L720,615 L910,495 L1120,605 L1320,520 L1490,610 L1600,565" fill="none" stroke="#3CB9DA" stroke-opacity="0.22" stroke-width="2"/>
+  <!-- Atmospheric mist layer -->
+  <rect y="420" width="1600" height="480" fill="url(#mist)"/>
+</svg>

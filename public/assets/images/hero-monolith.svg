@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <radialGradient id="halo" cx="50%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#3CB9DA" stop-opacity="0.35"/>
+      <stop offset="55%" stop-color="#003642" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0A0B0E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leftFacet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#27323A"/>
+      <stop offset="45%" stop-color="#14181F"/>
+      <stop offset="100%" stop-color="#090A0D"/>
+    </linearGradient>
+    <linearGradient id="rightFacet" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3CB9DA" stop-opacity="0.45"/>
+      <stop offset="18%" stop-color="#1B242B"/>
+      <stop offset="100%" stop-color="#07080B"/>
+    </linearGradient>
+    <linearGradient id="coreFacet" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#344652"/>
+      <stop offset="30%" stop-color="#171B22"/>
+      <stop offset="100%" stop-color="#0A0B0E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="#0A0B0E"/>
+  <circle cx="400" cy="300" r="340" fill="url(#halo)"/>
+  <!-- Obsidian brutalist geometric monolith -->
+  <polygon points="400,75 265,245 235,770 400,770" fill="url(#leftFacet)"/>
+  <polygon points="400,75 535,245 565,770 400,770" fill="url(#rightFacet)"/>
+  <polygon points="400,75 335,260 325,770 400,770 475,770 465,260" fill="url(#coreFacet)" opacity="0.9"/>
+  <!-- Sharp cyan rim edges -->
+  <polyline points="265,245 400,75 535,245" fill="none" stroke="#60D5F6" stroke-width="2.5" stroke-opacity="0.85"/>
+  <line x1="400" y1="75" x2="400" y2="740" stroke="#3CB9DA" stroke-width="1.5" stroke-opacity="0.45"/>
+  <line x1="335" y1="260" x2="465" y2="260" stroke="#3CB9DA" stroke-width="1" stroke-opacity="0.35"/>
+  <!-- Floating subtle cyan beacon ring -->
+  <circle cx="400" cy="195" r="24" fill="none" stroke="#3CB9DA" stroke-width="2" stroke-opacity="0.7"/>
+  <circle cx="400" cy="195" r="6" fill="#60D5F6" opacity="0.9"/>
+</svg>

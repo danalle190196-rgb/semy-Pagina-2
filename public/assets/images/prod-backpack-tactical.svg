@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#F7F6F9"/>
+      <stop offset="100%" stop-color="#EAE8EE"/>
+    </radialGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1B1B1F" stop-opacity="0.28"/>
+      <stop offset="70%" stop-color="#1B1B1F" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#1B1B1F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="packBody" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#2D3038"/>
+      <stop offset="45%" stop-color="#1D1F24"/>
+      <stop offset="100%" stop-color="#101114"/>
+    </linearGradient>
+    <linearGradient id="packPocket" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#252830"/>
+      <stop offset="100%" stop-color="#131519"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="680" rx="220" ry="38" fill="url(#floorShadow)"/>
+  <!-- Top handle -->
+  <path d="M350,152 C350,118 450,118 450,152" fill="none" stroke="#18191D" stroke-width="22" stroke-linecap="round"/>
+  <!-- Side compression straps -->
+  <rect x="204" y="340" width="24" height="160" rx="10" fill="#141518"/>
+  <rect x="572" y="340" width="24" height="160" rx="10" fill="#141518"/>
+  <!-- Main backpack silhouette -->
+  <path d="M265,165 C300,138 500,138 535,165 C575,205 588,330 582,585 C580,632 548,662 498,666 L302,666 C252,662 220,632 218,585 C212,330 225,205 265,165 Z" fill="url(#packBody)"/>
+  <!-- Top flap & seam -->
+  <path d="M236,275 Q400,305 564,275" fill="none" stroke="#0C0D10" stroke-width="6"/>
+  <path d="M236,278 Q400,308 564,278" fill="none" stroke="#3A3E48" stroke-width="1.5"/>
+  <!-- Front lower tactical pocket -->
+  <rect x="258" y="345" width="284" height="255" rx="26" fill="url(#packPocket)" stroke="#2E323B" stroke-width="2"/>
+  <!-- Waterproof sealed vertical zip -->
+  <line x1="400" y1="365" x2="400" y2="575" stroke="#0A0B0E" stroke-width="8" stroke-linecap="round"/>
+  <rect x="392" y="395" width="16" height="26" rx="4" fill="#3CB9DA"/>
+  <!-- Dual anodized strap buckles -->
+  <rect x="302" y="245" width="22" height="115" rx="4" fill="#121316"/>
+  <rect x="476" y="245" width="22" height="115" rx="4" fill="#121316"/>
+  <rect x="296" y="286" width="34" height="26" rx="5" fill="#2A2E36" stroke="#464A54" stroke-width="2"/>
+  <rect x="470" y="286" width="34" height="26" rx="5" fill="#2A2E36" stroke="#464A54" stroke-width="2"/>
+  <!-- Subtle cyan logo bar -->
+  <rect x="372" y="318" width="56" height="5" rx="2.5" fill="#3CB9DA" opacity="0.85"/>
+</svg>
